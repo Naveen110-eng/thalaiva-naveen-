@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://naveen110-eng.github.io/thalaiva-naveen-/sitemap.xml
