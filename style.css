@@ -59,3 +59,55 @@
   outline: 2px solid #e5b653;
   outline-offset: 4px;
 }
+
+.blog-card {
+  display: flex;
+  flex-direction: column;
+  transition: .3s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-7px);
+  border-color: #d6a34c;
+  box-shadow: 0 12px 30px rgba(214,163,76,.13);
+}
+
+.blog-article {
+  scroll-margin-top: 90px;
+  background: linear-gradient(145deg,#171411,#0d0c0b);
+  border: 1px solid #49371e;
+  border-radius: 12px;
+  padding: 32px;
+  margin-top: 25px;
+}
+
+.blog-article h2 {
+  font-family: "Playfair Display",serif;
+  color: #e7bd69;
+  font-size: 30px;
+}
+
+.blog-article h3 {
+  color: #f1d59e;
+}
+
+.blog-article p {
+  color: #c5bfb5;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.blog-article a {
+  color: #e7b653;
+  font-size: 12px;
+}
+
+@media(max-width:600px) {
+  .blog-article {
+    padding: 20px;
+  }
+  .blog-article h2 {
+    font-size: 24px;
+  }
+}
+
